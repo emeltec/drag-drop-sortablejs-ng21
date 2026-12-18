@@ -1,0 +1,22 @@
+<div class="dashboard">
+  <h4>Cuentas seleccionadas ({{ selectedAccounts.length }} / {{ maxSelectedAccounts }})</h4>
+  <div #selectedList class="selected-accounts">
+    @for(account of selectedAccounts; track account.id) {
+      <div class="account">
+        <div class="name">{{ account.name }}</div>
+        <div class="number">{{ account.number }}</div>
+      </div>
+    }
+  </div>
+
+  <hr>
+  <h4>Cuentas disponibles: {{ availableAccounts.length }}</h4>
+  <div #availableList class="available-accounts">
+    @for(account of availableAccounts; track account.id) {
+      <div class="account">
+        <div class="name">{{ account.name }}</div>
+        <div class="number">{{ account.number }}</div>
+      </div>
+    }
+  </div>
+</div>

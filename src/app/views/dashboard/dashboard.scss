@@ -1,0 +1,35 @@
+.selected-accounts,
+.available-accounts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 10px;
+  border: 2px dashed #b90088;
+  min-height: 16px;
+  border-radius: 8px;
+}
+
+.account {
+  background: #b4b4b7;
+  border-radius: 6px;
+  padding: 12px;
+  cursor: grab;
+
+  .name {
+    font-size: 18px;
+    font-weight: 800;
+  }
+}
+
+.account:active {
+  cursor: grabbing;
+}
+
+.sortable-ghost {
+  // opacity: 0.4;
+  border: 2px dashed #03771e;
+}
+
+.sortable-chosen {
+  background: #b7e1bb;
+}
